@@ -373,3 +373,7 @@ Automated unit tests are planned (see [Future work](#future-work)).
 ---
 
 *Built as a university project on a Digital Twin based patient health monitoring system.*
+
+AUTHORS:
+Aarav Chopra : aaravchopracs28-gif
+Divyanshi Sharma : DivyanshiSharma-sudo
